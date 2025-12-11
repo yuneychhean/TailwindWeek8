@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>StudyHub — Learning Resources</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+    
+  </head>
+
+  <body class="font-sans text-black p-5 flex justify-center items-start min-h-screen leading-[1.45]">
+    <div class="w-full max-w-[1100px] mx-auto">
+      <!-- Header -->
+      <header class=" flex justify-between items-center gap-4 mb-6">
+        <div class="flex items-center gap-3">
+          <div class=" w-12 h-12 rounded-xl bg-gradient-to-tr from-[#4f46e5] to-[#06b6d4] flex items-center justify-center text-white font-bold shadow-[0_6px_18px_rgba(15,23,42,0.08)]">
+            SH</div>
+          <div>
+            <div style="font-weight: 800">StudyHub</div>
+            <div class="small">Learn together • Build faster</div>
+          </div>
+        </div>
+
+        <nav aria-label="Primary" class="flex gap-4 items-center">
+          <a href="#courses" class=" text-slate-500 no-underline font-semibold px-3 py-2 rounded-md">Courses</a>
+          <a href="#resources" class="text-slate-500 no-underline font-semibold px-3 py-2 rounded-md">Resources</a>
+          <a href="#community" class="text-slate-500 no-underline font-semibold px-3 py-2 rounded-md">Community</a>
+          <a href="#signup" class="primary text-white no-underline font-semibold px-3 py-2 rounded-md bg-blue-600" >Get Started</a>
+        </nav>
+      </header>
+
+      <!-- Hero -->
+      <section class=" hero grid lg:grid-cols-2 gap-6 items-center md:grid-cols-1 mb-7" aria-labelledby="hero-heading">
+        <div class=" card bg-gradient-to-b from-[rgba(255,255,255,0.6)] to-[rgba(255,255,255,0.9)] p-7 rounded-2xl shadow-[0_6px_20px_rgba(2,6,23,0.06)] ">
+          <h1 id="hero-heading" class="font-bold mb-12 text-4xl">Your weekly learning playground</h1>
+          <p class="text-slate-500 mb-4">
+            Curated bite-sized courses, hands-on projects, and community
+            challenges to keep you learning consistently.
+          </p>
+          <div class="cta-row flex gap-3">
+            <button class="btn btn-primary py-3 px-4 rounded-2xl font-bold bg-blue-600 text-white">Explore Courses</button>
+            <button class="btn btn-outline py-3 px-4 rounded-2xl font-bold bg-transparent border-2 border-[#e6eef9] text-blue-600">Join Community</button>
+          </div>
+
+          <hr
+            style="margin: 18px 0; border: none; border-top: 1px solid #eef2ff"
+          />
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap">
+            <div style="min-width: 160px">
+              <div class="small">Next live workshop</div>
+              <div style="font-weight: 700">Stateful APIs • Dec 15</div>
+            </div>
+            <div style="min-width: 160px">
+              <div class="small">Active learners</div>
+              <div style="font-weight: 700">3,412</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signup card -->
+        <aside class="card bg-gradient-to-b from-[rgba(255,255,255,0.6)] to-[rgba(255,255,255,0.9)] p-7 rounded-2xl shadow-[0_6px_20px_rgba(2,6,23,0.06)] " aria-labelledby="signup-title">
+          <h2 id="signup-title" class="text-2xl mb-2 font-bold ">
+            Start your free plan
+          </h2>
+          <p class="muted text-slate-500 mb-3">
+            No credit card — upgrade anytime.
+          </p>
+          <form
+            id="signup"
+            style="display: flex; flex-direction: column; gap: 10px"
+          >
+            <input
+              type="text"
+              placeholder="Full name"
+              style="
+                padding: 10px;
+                border-radius: 8px;
+                border: 1px solid #e6eef9;
+              "
+            />
+            <input
+              type="email"
+              placeholder="Email address"
+              style="
+                padding: 10px;
+                border-radius: 8px;
+                border: 1px solid #e6eef9;
+              "
+            />
+            <button type="submit" class="btn btn-primary py-3 px-4 rounded-2xl font-bold bg-blue-600 text-white">
+              Create account
+            </button>
+          </form>
+        </aside>
+      </section>
+
+      <!-- Features -->
+      <section class="features grid lg:grid-cols-3 md:grid-cols-2  sm:grid-cols-2 gap-4 mb-7" aria-label="features">
+        <div class="feature p-4 rounded-2xl shadow-[0 6px 18px rgba(2, 6, 23, 0.04)] flex gap-3 items-start bg-gray-50">
+          <div class="w-[46px] h-[46px] rounded-lg p-2 bg-[#eef2ff] flex justify-center items-center font-bold"
+                >
+            PG
+          </div>
+          <div>
+            <h3 class="mb-1.5 text-xl">Project Guided</h3>
+            <p class="text-slate-500 text-3">Short projects with guided steps and solution walkthroughs.</p>
+          </div>
+        </div>
+
+        <div class="feature bg-gray-50 p-4 rounded-2xl shadow-[0 6px 18px rgba(2, 6, 23, 0.04)] flex gap-3 items-start">
+          <div class="w-[46px] h-[46px] rounded-lg p-2 bg-[#fff7ed] flex justify-center items-center font-bold"
+           
+          >
+            LR
+          </div>
+          <div>
+            <h3 class="mb-1.5 text-xl" >Learning Roadmaps</h3>
+            <p class="text-slate-500 text-3">Structured paths from beginner to job-ready levels.</p>
+          </div>
+        </div>
+
+        <div class="feature bg-gray-50 p-4 rounded-2xl shadow-[0 6px 18px rgba(2, 6, 23, 0.04)] flex gap-3 items-start">
+          <div class="w-[46px] h-[46px] rounded-lg p-2 bg-[#ecfccb] flex justify-center items-center font-bold "
+          >
+            CM
+          </div>
+          <div>
+            <h3 class="mb-1.5 text-xl" >Community Mentors</h3>
+            <p class="text-slate-500 text-3">Mentor hours and peer feedback to accelerate growth.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resources grid -->
+      <section id="resources" class="resources grid grid-cols-2 lg:grid-cols-4 md:grid-cols-3 gap-3.5 mb-7" aria-label="resources">
+        <article class="resource bg-white p-3 rounded-md flex flex-col gap-2">
+          <img class=" w-full h-[110px] object-cover rounded-md"
+            src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcd"
+            alt="notebook and coffee"
+          />
+          <h4 class="text-[15px] font-bold">How to build a daily coding habit</h4>
+          <p class="muted text-[13px] text-slate-500">10 min read • Beginner</p>
+        </article>
+
+        <article class="resource bg-white p-3 rounded-md flex flex-col gap-2">
+          <img class="w-full h-[110px] object-cover rounded-md"
+            src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=efgh"
+            alt="laptop"
+          />
+          <h4 class="text-[15px] font-bold">Deploy your first Node.js app</h4>
+          <p class="muted text-[13px] text-slate-500">30 min guide • Intermediate</p>
+        </article>
+
+        <article class="resource bg-white p-3 rounded-md flex flex-col gap-2">
+          <img class="w-full h-[110px] object-cover rounded-md"
+            src="data:image/jpeg;base64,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"
+            alt="whiteboard diagram"
+          />
+          <h4 class="text-[15px] font-bold">The System design crash course</h4>
+          <p class="muted text-[13px] text-slate-500">45 min • Intermediate</p>
+        </article>
+
+        <article class="resource bg-white p-3 rounded-md flex flex-col gap-2">
+          <img class="w-full h-[110px] object-cover rounded-md"
+            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=mnop"
+            alt="team"
+          />
+          <h4 class="text-[15px] font-bold">How to work in open source</h4>
+          <p class="muted text-[13px] text-slate-500">25 min • All levels</p>
+        </article>
+      </section>
+
+      <!-- Two-column layout with sidebar -->
+      <section class="layout grid lg:grid-cols-2 gap-4 mb-7 " aria-label="dashboard">
+        <div>
+          <div class="card mb-3.5 grid col-span-2">
+            <h3 class="mb-2.5">Your active courses</h3>
+            <div class="flex flex-col gap3">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  gap: 12px;
+                "
+              >
+                <div>
+                  <div style="font-weight: 700">Fullstack Basics</div>
+                  <div class="small">Module 3 of 8</div>
+                </div>
+                <div style="min-width: 120px">
+                  <div class="small">Progress</div>
+                  <div
+                    style="
+                      height: 8px;
+                      background: #eef2ff;
+                      border-radius: 8px;
+                      margin-top: 6px;
+                      overflow: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 78%;
+                        height: 100%;
+                        background: linear-gradient(90deg, #7c3aed, #06b6d4);
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                  gap: 12px;
+                "
+              >
+                <div>
+                  <div style="font-weight: 700">Intro to Databases</div>
+                  <div class="small">Module 1 of 5</div>
+                </div>
+                <div style="min-width: 120px">
+                  <div class="small">Progress</div>
+                  <div
+                    style="
+                      height: 8px;
+                      background: #eef2ff;
+                      border-radius: 8px;
+                      margin-top: 6px;
+                      overflow: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        width: 36%;
+                        height: 100%;
+                        background: linear-gradient(90deg, #34d399, #06b6d4);
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card list-none grid rounded-2xl">
+            <h3 class="mb-2.5 text-2xl font-bold ">Community Challenges</h3>
+            <ul  class="list-none grid grid-rows-2 gap-2.5">
+              <li class="bg-[#ffff] flex justify-between items-centerbg-gradient-to-b from-[rgba(255,255,255,0.6)] to-[rgba(255,255,255,0.9)] p-4 rounded-2xl shadow-[0_6px_20px_rgba(2,6,23,0.06)]"
+              >
+                <div>
+                  <div style="font-weight: 700">30-day JS challenge</div>
+                  <div class="small text-slate-500 text-[13px]">Day 12 • 120 people active</div>
+                </div>
+                <button class="btn btn-outline py-3 px-4 rounded-2xl font-bold bg-transparent border-2 border-[#e6eef9] text-blue-600 ">Join</button>
+              </li>
+              <li class="bg-[#ffff] flex justify-between items-centerbg-gradient-to-b from-[rgba(255,255,255,0.6)] to-[rgba(255,255,255,0.9)] p-4 rounded-2xl shadow-[0_6px_20px_rgba(2,6,23,0.06)]"
+              >
+                <div>
+                  <div class="font-bold">Weekly Algo Sprint</div>
+                  <div class="small text-slate-500 text-[13px]">Sat • 10:00 AM</div>
+                </div>
+                <button class="btn btn-outline py-3 px-4 rounded-2xl font-bold bg-transparent border-2 border-[#e6eef9] text-blue-600">RSVP</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="sidebar bg-white p-4 rounded-md h-full flex flex-col gap-3 items-centerbg-gradient-to-b from-[rgba(255,255,255,0.6)] to-[rgba(255,255,255,0.9)] rounded-2xl shadow-[0_6px_20px_rgba(2,6,23,0.06)]" aria-labelledby="progress-title">
+          <h4 id="progress-title" class="mb-1.5 font-bold">
+            Learning streak
+          </h4>
+          <div class="progress flex justify-between items-center gap-3">
+            <div>
+              <div class="small text-slate-500 text-[13px]">This week</div>
+              <div class="font-bold">4 days</div>
+            </div>
+            <div class="bar flex flex-1 h-2.5 rounded-sm overflow-hidden bg-[#eef2ff]" aria-hidden="true">
+              <span class="block h-full w-[64%] bg-gradient-to-r from-purple-700 to-cyan-500 rounded"></span>
+            </div>
+          </div>
+
+          <div>
+            <h4  class="mb-1.5 font-semibold">Recommended topic</h4>
+            <div class="font-bold">APIs with Express</div>
+            <p class="small mt-2 font-bold">
+              A short path to build and deploy a REST API in under an hour.
+            </p>
+          </div>
+
+          <div class="mt-auto">
+            <h4 class="mb-2 font-bold ">Account</h4>
+            <div class="small text-slate-500 text-[13px]">Email: student@example.com</div>
+            <button class="btn btn-outline py-3 px-4 pt-2.5 rounded-2xl font-bold bg-transparent border-2 border-[#e6eef9] text-blue-600">
+              Manage plan
+            </button>
+          </div>
+        </aside>
+      </section>
+      <!-- Footer -->
+      <footer class="mt-4 grid grid-cols-2 gap-4 items-end">
+        <div>
+          <div style="font-weight: 800">StudyHub</div>
+          <div class="small text-[13px] text-slate-500">Learn together • Build faster</div>
+        </div>
+        <div class="flex gap-3 flex-wrap justify-end items-end"
+        >
+          <a class="small text-[13px] text-slate-500">Terms</a>
+          <a class="small text-[13px] text-slate-500" href="#">Privacy</a>
+          <a class="small text-[13px] text-slate-500" href="#">Support</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
